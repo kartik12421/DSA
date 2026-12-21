@@ -10,35 +10,34 @@
  */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-        if (head.next == null) {
+        if (head == null) {
+            return null;
+        }
+        if (head.next == null && n == 1) {
             return null;
         }
 
+        // 1. Compute size
         int size = 0;
         ListNode curr = head;
-
         while (curr != null) {
-            size++;
             curr = curr.next;
+            size++;
         }
 
-        // If the head needs to be removed
+        // 2. Removing the head node
         if (n == size) {
             return head.next;
         }
 
-        int indexToSearch = size - n;
-
+        // 3. Stop at the node JUST BEFORE the target node
+        int stepsToPrev = size - n - 1;
         ListNode prev = head;
-        int i = 1;
-
-        while (i < indexToSearch) {
+        for (int i = 0; i < stepsToPrev; i++) {
             prev = prev.next;
-            i++;
         }
 
         prev.next = prev.next.next;
-
         return head;
     }
 }
