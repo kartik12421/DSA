@@ -1,18 +1,18 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        // - wala
         if (x < 0) {
             return false;
-        };
-
-        int rev = 0;
-        int copy = x;
-
-        while (x != 0) {
-            rev = (rev * 10) + (x % 10);
-            x /= 10;
         }
 
-        return rev == copy;
+        int reverse = 0;
+        int temp = x;
+
+        while (temp != 0) {
+            int digit = temp % 10;
+            reverse = reverse * 10 + digit;
+            temp /= 10;
+        }
+
+        return (reverse == x);
     }
 }
