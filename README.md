@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik12421/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0027-remove-element](https://github.com/kartik12421/DSA/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/kartik12421/DSA/tree/master/0035-search-insert-position) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kartik12421/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Linked List
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik12421/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/kartik12421/DSA/tree/master/0035-search-insert-position) |
 ## Divide and Conquer
 |  |
 | ------- |
