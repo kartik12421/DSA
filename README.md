@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik12421/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/kartik12421/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/kartik12421/DSA/tree/master/0035-search-insert-position) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kartik12421/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/kartik12421/DSA/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/kartik12421/DSA/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/kartik12421/DSA/tree/master/0234-palindrome-linked-list) |
@@ -49,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/kartik12421/DSA/tree/master/0009-palindrome-number) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
