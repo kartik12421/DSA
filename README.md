@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/kartik12421/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/kartik12421/DSA/tree/master/0035-search-insert-position) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kartik12421/DSA/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kartik12421/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Linked List
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/kartik12421/DSA/tree/master/0234-palindrome-linked-list) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kartik12421/DSA/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Recursion
 |  |
 | ------- |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
+## Design
+|  |
+| ------- |
+| [1381-design-a-stack-with-increment-operation](https://github.com/kartik12421/DSA/tree/master/1381-design-a-stack-with-increment-operation) |
 <!---LeetCode Topics End-->
