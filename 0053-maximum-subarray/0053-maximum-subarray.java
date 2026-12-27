@@ -1,3 +1,5 @@
+//Kadan's algorithm
+
 class Solution {
     public int maxSubArray(int[] nums) {
         int max_to_far = nums[0];
