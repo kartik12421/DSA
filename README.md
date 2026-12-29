@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/kartik12421/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/kartik12421/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/kartik12421/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartik12421/DSA/tree/master/0283-move-zeroes) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/kartik12421/DSA/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kartik12421/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/kartik12421/DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/kartik12421/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/kartik12421/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/kartik12421/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/kartik12421/DSA/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -74,12 +77,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/kartik12421/DSA/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/kartik12421/DSA/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kartik12421/DSA/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/kartik12421/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/kartik12421/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 ## Design
 |  |
 | ------- |
@@ -103,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/kartik12421/DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
