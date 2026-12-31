@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/kartik12421/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/kartik12421/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/kartik12421/DSA/tree/master/0169-majority-element) |
+| [0228-summary-ranges](https://github.com/kartik12421/DSA/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartik12421/DSA/tree/master/0283-move-zeroes) |
 | [0867-transpose-matrix](https://github.com/kartik12421/DSA/tree/master/0867-transpose-matrix) |
