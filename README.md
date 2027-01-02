@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/kartik12421/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/kartik12421/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/kartik12421/DSA/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kartik12421/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kartik12421/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/kartik12421/DSA/tree/master/0125-valid-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kartik12421/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
